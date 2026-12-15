@@ -1,0 +1,50 @@
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+SIVA EDR PORTAL - INSTRUCCIONES DE USO
+======================================
+
+Este modulo contiene el servidor central y el dashboard. No inicia un agente local.
+
+REQUISITOS
+- Windows 10/11 o Windows Server.
+- Ejecutar como administrador.
+- Puerto TCP 8888 disponible.
+- Perfil de red privado para acceso desde otros equipos.
+
+INICIO
+1. Ejecute start_portal.bat como administrador.
+2. El servidor creara data\ingest.token si no existe.
+3. Abra http://127.0.0.1:8888 en el equipo local.
+4. Desde otro equipo use http://IP-DEL-SERVIDOR:8888.
+5. La contraseña inicial se guarda en data\initial_administrator_password.txt.
+
+CONFIGURACION DE AGENTES
+1. Inicie sesion en el dashboard.
+2. Abra la vista Equipos.
+3. Use Descargar configuracion de agentes.
+4. Distribuya agent-config.json a cada agente Windows.
+5. Para Linux copie server_url y el token a la orden de instalacion.
+
+DETENER
+Ejecute close_portal.bat como administrador.
+
+SEGURIDAD
+- No comparta data\ingest.token publicamente.
+- Cambie la contraseña inicial despues del primer acceso.
+- Para produccion use HTTPS mediante un proxy inverso o terminacion TLS.

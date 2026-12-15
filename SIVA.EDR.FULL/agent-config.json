@@ -1,0 +1,10 @@
+{
+  "application_name": "SIVA EDR",
+  "configuration_type": "agent_connection",
+  "generated_at_utc": "2026-11-24T03:06:43.249734+00:00",
+  "server_ipv4": "192.168.1.68",
+  "server_url": "http://192.168.1.68:8899",
+  "dashboard_port": 8899,
+  "ingest_token": "AVZIy9dYUQiDEQ9xIr77lQRS-nVT1y31zzqA8mzB7NE",
+  "transport_require_https": false
+}

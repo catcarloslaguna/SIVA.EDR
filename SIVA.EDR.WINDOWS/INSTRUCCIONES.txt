@@ -1,0 +1,52 @@
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+SIVA EDR WINDOWS - INSTRUCCIONES DE USO
+=======================================
+
+Este modulo contiene solamente el agente para endpoints Windows.
+
+REQUISITOS
+- Windows 10/11 o Windows Server.
+- Ejecutar como administrador.
+- El Portal debe estar iniciado y accesible por TCP/8888.
+
+CONFIGURACION RECOMENDADA
+1. En el Portal descargue agent-config.json desde la vista Equipos.
+2. Copie agent-config.json en esta misma carpeta.
+3. Ejecute start_agent.bat como administrador.
+4. El iniciador aplicara server_url, token y configuracion de transporte.
+5. Verifique el endpoint en la vista Equipos del Portal.
+
+CONFIGURACION MANUAL
+Ejemplo HTTPS:
+powershell.exe -ExecutionPolicy Bypass -File .\Configure-SIVA-Agent.ps1 -ServerAddress "https://192.168.1.10:8888" -IngestToken "TOKEN_DEL_ENDPOINT"
+
+Para laboratorios HTTP use preferentemente agent-config.json generado por el Portal.
+
+DETENER
+Ejecute close_agent.bat como administrador.
+
+MENU CONTEXTUAL
+El agente registra la opcion "Analizar con SIVA EDR" cuando cuenta con privilegios suficientes.
+
+DIAGNOSTICO
+- Compruebe conectividad: Test-NetConnection IP-DEL-SERVIDOR -Port 8888
+- Confirme que server_url no sea 127.0.0.1 en un endpoint remoto.
+- Confirme que el token pertenezca al Portal correcto.
+- Revise data\agent-status.json y la consola del agente.

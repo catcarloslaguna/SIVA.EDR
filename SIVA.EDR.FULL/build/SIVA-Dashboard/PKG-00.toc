@@ -1,0 +1,490 @@
+('C:\\Users\\unam\\Desktop\\SIVA '
+ 'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\SIVA-Dashboard.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True},
+ [('PYZ-00.pyz',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.EDR\\.venv38\\lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.EDR\\.venv38\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.EDR\\.venv38\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.EDR\\.venv38\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('dashboard',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\dashboard.py',
+   'PYSOURCE'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('VCRUNTIME140.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('python38.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\python38.dll',
+   'BINARY'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('ucrtbase.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\ucrtbase.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\jxrlib\\jxrlib\\bin\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\jxrlib\\jxrlib\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-sysinfo-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-1.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-fibers-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-kernel32-legacy-l1-1-1.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-kernel32-legacy-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-core-fibers-l1-1-0.dll',
+   'BINARY'),
+  ('select.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('_decimal.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_multiprocessing.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('_elementtree.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_elementtree.pyd',
+   'EXTENSION'),
+  ('psutil\\_psutil_windows.pyd',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.EDR\\.venv38\\lib\\site-packages\\psutil\\_psutil_windows.pyd',
+   'EXTENSION'),
+  ('markupsafe\\_speedups.cp38-win_amd64.pyd',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.EDR\\.venv38\\lib\\site-packages\\markupsafe\\_speedups.cp38-win_amd64.pyd',
+   'EXTENSION'),
+  ('_overlapped.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_overlapped.pyd',
+   'EXTENSION'),
+  ('_asyncio.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_asyncio.pyd',
+   'EXTENSION'),
+  ('_sqlite3.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_sqlite3.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\native\\libheif\\libheif\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('libssl-1_1.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\libssl-1_1.dll',
+   'BINARY'),
+  ('libcrypto-1_1.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\libcrypto-1_1.dll',
+   'BINARY'),
+  ('libffi-7.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\libffi-7.dll',
+   'BINARY'),
+  ('python3.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\python3.dll',
+   'BINARY'),
+  ('sqlite3.dll',
+   'C:\\Users\\unam\\AppData\\Local\\Programs\\Python\\Python38\\DLLs\\sqlite3.dll',
+   'BINARY'),
+  ('assets\\Agente EDR.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\Agente EDR.png',
+   'DATA'),
+  ('assets\\Dashboard.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\Dashboard.png',
+   'DATA'),
+  ('assets\\Presentacion.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\Presentacion.png',
+   'DATA'),
+  ('assets\\autorun.ico',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\autorun.ico',
+   'DATA'),
+  ('assets\\autorun.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\autorun.png',
+   'DATA'),
+  ('assets\\favicon-blue.ico',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\favicon-blue.ico',
+   'DATA'),
+  ('assets\\siva-blue-theme.css',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\siva-blue-theme.css',
+   'DATA'),
+  ('assets\\siva-brand.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\siva-brand.png',
+   'DATA'),
+  ('assets\\siva-favicon-blue.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\siva-favicon-blue.png',
+   'DATA'),
+  ('assets\\siva-identity.css',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\siva-identity.css',
+   'DATA'),
+  ('assets\\siva-report-logo.png',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\assets\\siva-report-logo.png',
+   'DATA'),
+  ('templates\\executive_report.html',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\templates\\executive_report.html',
+   'DATA'),
+  ('templates\\index.html',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\templates\\index.html',
+   'DATA'),
+  ('base_library.zip',
+   'C:\\Users\\unam\\Desktop\\SIVA '
+   'PROYECT\\SIVA.ALESTRA\\SIVA.EDR.FULL\\build\\SIVA-Dashboard\\base_library.zip',
+   'DATA'),
+  ('importlib_metadata-8.5.0.dist-info\\top_level.txt',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\importlib_metadata-8.5.0.dist-info\\top_level.txt',
+   'DATA'),
+  ('importlib_metadata-8.5.0.dist-info\\RECORD',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\importlib_metadata-8.5.0.dist-info\\RECORD',
+   'DATA'),
+  ('importlib_metadata-8.5.0.dist-info\\METADATA',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\importlib_metadata-8.5.0.dist-info\\METADATA',
+   'DATA'),
+  ('importlib_metadata-8.5.0.dist-info\\WHEEL',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\importlib_metadata-8.5.0.dist-info\\WHEEL',
+   'DATA'),
+  ('importlib_metadata-8.5.0.dist-info\\LICENSE',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\importlib_metadata-8.5.0.dist-info\\LICENSE',
+   'DATA'),
+  ('importlib_metadata-8.5.0.dist-info\\INSTALLER',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\importlib_metadata-8.5.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\METADATA',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\itsdangerous-2.2.0.dist-info\\METADATA',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\REQUESTED',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\REQUESTED',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\INSTALLER',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\itsdangerous-2.2.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('blinker-1.8.2.dist-info\\INSTALLER',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\blinker-1.8.2.dist-info\\INSTALLER',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\LICENSE.txt',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\itsdangerous-2.2.0.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\RECORD',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\itsdangerous-2.2.0.dist-info\\RECORD',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\METADATA',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\METADATA',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\entry_points.txt',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\entry_points.txt',
+   'DATA'),
+  ('werkzeug-3.0.6.dist-info\\WHEEL',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\werkzeug-3.0.6.dist-info\\WHEEL',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\INSTALLER',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\INSTALLER',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\WHEEL',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\itsdangerous-2.2.0.dist-info\\WHEEL',
+   'DATA'),
+  ('werkzeug-3.0.6.dist-info\\RECORD',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\werkzeug-3.0.6.dist-info\\RECORD',
+   'DATA'),
+  ('blinker-1.8.2.dist-info\\WHEEL',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\blinker-1.8.2.dist-info\\WHEEL',
+   'DATA'),
+  ('werkzeug-3.0.6.dist-info\\METADATA',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\werkzeug-3.0.6.dist-info\\METADATA',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\RECORD',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\RECORD',
+   'DATA'),
+  ('blinker-1.8.2.dist-info\\REQUESTED',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\blinker-1.8.2.dist-info\\REQUESTED',
+   'DATA'),
+  ('itsdangerous-2.2.0.dist-info\\REQUESTED',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\itsdangerous-2.2.0.dist-info\\REQUESTED',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\LICENSE.txt',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('blinker-1.8.2.dist-info\\LICENSE.txt',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\blinker-1.8.2.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('werkzeug-3.0.6.dist-info\\LICENSE.txt',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\werkzeug-3.0.6.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('blinker-1.8.2.dist-info\\METADATA',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\blinker-1.8.2.dist-info\\METADATA',
+   'DATA'),
+  ('blinker-1.8.2.dist-info\\RECORD',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\blinker-1.8.2.dist-info\\RECORD',
+   'DATA'),
+  ('flask-3.0.3.dist-info\\WHEEL',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\flask-3.0.3.dist-info\\WHEEL',
+   'DATA'),
+  ('werkzeug-3.0.6.dist-info\\REQUESTED',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\werkzeug-3.0.6.dist-info\\REQUESTED',
+   'DATA'),
+  ('werkzeug-3.0.6.dist-info\\INSTALLER',
+   'c:\\users\\unam\\desktop\\siva '
+   'proyect\\siva.edr\\.venv38\\lib\\site-packages\\werkzeug-3.0.6.dist-info\\INSTALLER',
+   'DATA')],
+ False,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)

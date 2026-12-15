@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "username": "administrador",
+      "salt": "yZXs8O/ywp/F/8QKijSW/Q==",
+      "password_hash": "MNCldcPV59MiYNewQbssef7+QRTHMyETFmJIrMuDxhw=",
+      "role": "administrador",
+      "permissions": [
+        "*"
+      ]
+    }
+  ]
+}

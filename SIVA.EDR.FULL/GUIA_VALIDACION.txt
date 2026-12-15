@@ -1,0 +1,157 @@
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+SIVA - PAQUETE DE PRUEBAS
+Propietario: Carlos Enrique Miguel Martinez
+
+CONTENIDO
+=========
+
+bin\SIVA-Dashboard.exe     Servidor de logs y dashboard web.
+bin\SIVA-Agent.exe         Agente para monitorear un endpoint.
+bin\SIVA-Agent-Setup.exe   Instalador grafico del agente.
+bin\SIVA-RuleTester.exe    Probador local de reglas.
+config.json                      Configuracion base del servidor.
+Test-SIVA-Rule.ps1             Interfaz PowerShell del probador.
+edr\detections.py               Codigo fuente de todas las reglas integradas.
+validation\validation_detections.py  Validacion de cobertura de las reglas integradas.
+Enable-SIVA-ProcessAudit.ps1   Activa evento 4688 y linea de comandos.
+
+Las reglas integradas de detections.py ya estan incorporadas en los ejecutables
+compilados del agente y del probador. El archivo Python se incluye para consulta
+y auditoria; editarlo no modifica los EXE existentes. Para aplicar cambios a
+esas reglas se deben volver a compilar los binarios. Las reglas creadas desde
+el dashboard se distribuyen por separado mediante la politica central.
+
+COBERTURA DE REGLAS
+===================
+
+El agente compilado incluye PROC-001 a PROC-055, NET-001 y NET-002. La familia
+PROC-005 contiene 14 variantes de comportamiento CMD. Las pruebas en
+validation\validation_detections.py verifica todos los identificadores, varios subcasos
+de herramientas y casos normales para reducir falsos positivos.
+
+NMAP: EJECUCION E INSTALACION
+============================
+
+PROC-021 alerta cuando se ejecuta nmap.exe, incluso desde CMD o PowerShell.
+PROC-023 alerta cuando se inicia un instalador Nmap, un comando winget, choco,
+scoop o msiexec relacionado, o cuando aparece nmap.exe en las rutas comunes de
+instalacion Program Files, Program Files (x86) y LocalAppData\Nmap.
+
+El instalador del agente solicita elevacion de Windows. Deje marcada la opcion
+de auditoria para habilitar los eventos 4688 y lineas de comandos. El agente
+debe iniciarse con privilegios suficientes para consultar el registro Security.
+En Endpoints, la columna Captura de procesos muestra si puede consultar 4688 o
+Sysmon. Si ambos indican unavailable, la captura depende del sondeo y puede
+perder comandos que terminan rapidamente.
+
+La aparicion del archivo Nmap se detecta solo si el agente ya estaba activo
+antes de instalarlo. En instalaciones realizadas en rutas personalizadas fuera
+de las rutas comunes, la deteccion depende del proceso instalador registrado.
+
+CAPTURA DE COMANDOS BREVES EN EL ENDPOINT
+========================================
+
+El sondeo de procesos puede perder comandos que terminan antes de la siguiente
+consulta. Para capturarlos mediante el registro de Windows, ejecute en cada
+endpoint una PowerShell como administrador:
+
+powershell -NoProfile -ExecutionPolicy Bypass -File "%USERPROFILE%\EDR\Enable-SIVA-ProcessAudit.ps1"
+
+Luego reinicie el agente. El recolector consulta eventos Security 4688 y, si
+Sysmon esta instalado, eventos Sysmon ID 1. Para comprobar el registro:
+
+wevtutil qe Security /q:"*[System[(EventID=4688)]]" /rd:true /c:3 /f:text
+
+Si aparece Acceso denegado, ejecute el agente con permisos de administrador.
+La auditoria de procesos puede aumentar el volumen de eventos del equipo.
+
+Pruebas no destructivas con el agente activo:
+
+nmap --version
+curl https://example.invalid/tool.exe
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$PSVersionTable.PSVersion"
+
+El destino example.invalid es reservado para pruebas; curl no descargara un
+archivo real. Compruebe las alertas PROC-021, PROC-036 y PROC-035 en el
+dashboard. Si no aparecen, revise primero el evento 4688 y la conectividad.
+
+CREAR UNA REGLA DESDE EL DASHBOARD
+=================================
+
+1. Abra Reglas y respuesta > Nueva regla.
+2. Use ID USR-CURL-001, proceso curl.exe y comando *--upload-file*.
+3. Seleccione severidad Alta, respuesta Solo alertar y pruebe la coincidencia.
+4. Guarde. Los agentes reciben la politica en el siguiente ciclo.
+
+Las reglas integradas aparecen en la misma pestana. Editarlas crea una
+sobrescritura central: puede cambiar severidad, titulo, estado y bloqueo. Si
+agrega patrones, reemplaza la condicion integrada por esos patrones. Restaurar
+elimina la sobrescritura y recupera el comportamiento original.
+
+MAQUINA 2 - SERVIDOR
+====================
+
+Extraiga el ZIP y abra CMD como administrador en la carpeta extraida:
+
+netsh advfirewall firewall add rule name="SIVA Server" dir=in action=allow protocol=TCP localport=8888
+bin\SIVA-Dashboard.exe --host 0.0.0.0 --port 8888
+
+En el primer inicio se crea la carpeta data. Consulte:
+
+type data\initial_administrator_password.txt
+type data\ingest.token
+
+MAQUINA 1 - AGENTE
+==================
+
+Copie y ejecute bin\SIVA-Agent-Setup.exe. Capture la IP de la maquina 2,
+el puerto 8888 y el contenido de data\ingest.token del servidor.
+
+Para iniciar manualmente el agente despues de instalarlo:
+
+cd /d "%USERPROFILE%\EDR"
+SIVA-Agent.exe
+
+MAQUINA 3 - CONSULTA
+====================
+
+Sustituya IP_SERVIDOR por la IP de la maquina 2:
+
+start https://IP_SERVIDOR:8888
+
+VALIDACION
+==========
+
+En la maquina 1:
+
+curl https://IP_SERVIDOR:8888
+tasklist | findstr /i "SIVA-Agent.exe"
+
+En la maquina 2:
+
+netstat -ano | findstr ":8888"
+tasklist | findstr /i "SIVA-Dashboard.exe"
+
+NOTA
+====
+
+Este paquete es exclusivamente para pruebas de laboratorio. Los ejecutables no
+estan firmados digitalmente. Antes de una implementacion productiva deben agregarse
+TLS, certificados, rotacion de tokens y un procedimiento de cambio de contrasena.

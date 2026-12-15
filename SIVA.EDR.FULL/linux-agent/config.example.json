@@ -1,0 +1,22 @@
+{
+  "application_name": "SIVA EDR Linux",
+  "server_url": "https://192.168.1.10:8888",
+  "ingest_token": "REPLACE_WITH_ENDPOINT_TOKEN",
+  "transport_require_https": true,
+  "send_timeout_seconds": 8,
+  "poll_interval_seconds": 0.25,
+  "policy_refresh_seconds": 5,
+  "heartbeat_seconds": 30,
+  "hash_max_bytes": 52428800,
+  "blocking_enabled": true,
+  "blocking_mode": "safe",
+  "allow_custom_process_blocking": false,
+  "state_directory": "/var/lib/siva-edr",
+  "quarantine_path": "/var/lib/siva-edr/quarantine",
+  "monitored_paths": [
+    "/home",
+    "/tmp",
+    "/var/tmp",
+    "/opt"
+  ]
+}

@@ -1,0 +1,73 @@
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+SIVA EDR LINUX - INSTRUCCIONES DE USO
+=====================================
+
+Este modulo contiene el agente nativo Python para Linux y su servicio systemd.
+
+DISTRIBUCIONES
+Ubuntu, Debian, Kali Linux, Linux Mint, Pop!_OS, Fedora, RHEL, Rocky Linux,
+AlmaLinux, CentOS, Arch Linux, Manjaro, EndeavourOS, openSUSE y SUSE Linux.
+
+INSTALACION HTTP PARA LABORATORIO
+Reemplace la IP y el token con los valores generados por su Portal:
+
+sudo bash install.sh \
+  --server http://192.168.74.144:8888 \
+  --token "TOKEN_DEL_ENDPOINT" \
+  --allow-http
+
+INSTALACION HTTPS RECOMENDADA
+sudo bash install.sh \
+  --server https://IP-DEL-SERVIDOR:8888 \
+  --token "TOKEN_DEL_ENDPOINT"
+
+ESTADO Y LOGS
+sudo systemctl status siva-edr
+sudo journalctl -u siva-edr -f
+
+PROBAR BANNER DE TERMINAL
+source /etc/profile.d/siva-edr-banner.sh
+
+PROBAR ALERTA DE ESCRITORIO
+/usr/local/bin/siva-edr-desktop-banner
+
+LOG DE LA ALERTA DE ESCRITORIO
+cat "${XDG_RUNTIME_DIR:-/tmp}/siva-edr-desktop-banner-${UID}.log"
+
+REINICIAR
+sudo systemctl restart siva-edr
+
+PRUEBA DE UNA EJECUCION
+sudo python3 /opt/siva-edr/siva_linux_agent.py \
+  --config /etc/siva-edr/config.json \
+  --once
+
+DESINSTALAR
+sudo bash uninstall.sh
+
+PROTECCION DE SESIONES
+- SSH, FTP, RDP, red, shells y escritorio grafico no se terminan.
+- sudo, sudoedit, su, doas y pkexec generan alertas sin cerrar la sesion.
+- Las ejecuciones directas conservan la politica de bloqueo seguro.
+- El banner se muestra una vez por cada terminal interactiva y sesion SSH.
+- La alerta grafica se ejecuta mediante XDG Autostart dentro de la sesion del usuario.
+
+NOTA
+Los archivos BAT pertenecen a Windows. Este modulo Linux utiliza Python, Bash y systemd.

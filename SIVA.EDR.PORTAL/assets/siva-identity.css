@@ -1,0 +1,71 @@
+/*
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+*/
+:root{color-scheme:dark;--bg:#09090b;--card:#101013;--line:#26262c;--ink:#eeeef2;--muted:#a3a3af;--navy:#e32636;--blue:#e32636;--cyan:#ff6976}
+body{background:var(--bg);background-image:none;font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+body:after{display:none}
+header{background:#0d0d10;border-bottom:1px solid var(--line);padding:22px 28px 0;box-shadow:none}
+header h1{font:700 25px/1.2 Consolas,monospace;letter-spacing:3px}
+header h1:before,header h1:after{content:none}
+.brand-edition{color:var(--cyan);font-size:14px;letter-spacing:1px}
+.brand-lockup{gap:14px;padding-right:320px;min-height:48px}
+.brand-logo{width:38px;height:46px;filter:none}
+.brand-lockup .subtitle{font-size:10px;letter-spacing:2px;margin-top:7px;color:var(--muted);opacity:1}
+.top-actions{top:25px!important;right:28px!important}
+.header-tabs{margin-top:22px;gap:8px}
+.header-tabs button,.nav-group>summary{text-transform:none;font-family:"Segoe UI",Arial,sans-serif;font-size:13px;padding:11px 15px}
+.header-tabs button:not(.secondary){color:var(--cyan);background:#e3263610;border-bottom-color:var(--navy)}
+.nav-menu{background:#101013;border-color:#36303a;border-radius:7px}
+.nav-menu button{background:#101013;color:var(--ink)}
+.wrap{padding:28px;max-width:1800px}
+.overview-head h2{font-size:27px;letter-spacing:-.6px}
+.executive-eyebrow,.product-label,.label{font:10px/1.5 Consolas,monospace;letter-spacing:1.3px;color:var(--muted)}
+.executive-eyebrow{color:var(--cyan);margin-bottom:9px}
+.card,.filters,.rule-editor,.product-info,.product-card,.policy-panel,.rule-guide,.overview-card,.overview-tables .card{background:var(--card);border-color:var(--line);border-radius:9px;box-shadow:none}
+.card:hover,.product-card:hover{border-color:#443039}
+.kpi{background:var(--card);border-top:1px solid var(--line)}
+.kpi-accent{border-top:2px solid var(--navy)}
+.metric{font-variant-numeric:tabular-nums;letter-spacing:-1px}
+button{font-family:"Segoe UI",Arial,sans-serif;border-radius:6px;background:var(--navy);border-color:var(--navy);transition:background .15s,border-color .15s}
+button:hover{background:#bf1f30;box-shadow:none}
+.outline,.secondary{background:#151518;border-color:#36303a;color:#d4d4df}
+.outline:hover,.secondary:hover{background:#232328;border-color:#62505a}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+.field input,.field select,.field textarea,.hash-tools input,.login-card input{background:#0d0d10;border-color:#36303a;border-radius:6px;color:var(--ink)}
+.table-wrap{border-color:var(--line);border-radius:9px}
+table{background:var(--card)}th{background:#17171c;color:#c4c4d1}th,td{border-bottom-color:var(--line)}
+tbody tr:hover{background:#ffffff03}
+.event-date{color:var(--ink)}.event-clock{color:#b8b8c5}
+.product-version,.guide-step,.hash-editor{background:#151518;border-color:var(--line)}
+.product-card p,.product-hero p,.workflow-copy p{color:#c5c5ce}
+.login{background:radial-gradient(ellipse at 25% 45%,#54111d22,transparent 65%),#09090b}
+.login-card{width:min(840px,92vw);background:#101013;border:1px solid #36303a;border-radius:12px;box-shadow:0 24px 80px #0005}
+.login-layout{grid-template-columns:1fr 1fr;min-height:470px}
+.login-identity{align-items:flex-start;text-align:left;padding:40px;background:linear-gradient(#ffffff03 1px,transparent 1px),linear-gradient(90deg,#ffffff03 1px,transparent 1px),#0d0d10;background-size:48px 48px;border-color:var(--line)}
+.login-identity .brand-logo{width:90px;height:108px;filter:none;margin-bottom:28px}
+.login-identity h2{font:700 32px Consolas,monospace;letter-spacing:4px}
+.login-identity .label{font-size:10px;letter-spacing:2px}
+.login-identity .subtitle{color:var(--muted);margin-top:12px;line-height:1.7;opacity:1}
+.identity-motto{margin:30px 0 0;color:#d5a4ac;font:11px/1.8 Consolas,monospace}
+.identity-motto small{display:block;color:var(--muted);font-size:9px}
+.login-fields{padding:38px}.login-fields h3{font-size:25px;letter-spacing:-.5px}
+.login-fields label{font-size:12px;color:#c5c5ce}.login-fields .subtitle{color:var(--muted);opacity:1}
+.siva-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:20px 28px;border-top:1px solid var(--line);color:var(--muted);font:10px/1.8 Consolas,monospace}
+@media(max-width:760px){header{padding:18px 16px 0}.brand-lockup{padding-right:0}.top-actions{position:static;margin-top:18px;flex-wrap:wrap}.header-tabs{margin-top:16px;gap:0}.wrap{padding:20px 16px}.login-layout{grid-template-columns:1fr;min-height:0}.login-identity{padding:24px;border-bottom-color:var(--line)}.login-identity .brand-logo{width:48px;height:58px;margin-bottom:12px}.login-identity h2{font-size:25px}.identity-motto{margin-top:14px}.login-fields{padding:26px}.siva-footer{padding:20px 16px}}

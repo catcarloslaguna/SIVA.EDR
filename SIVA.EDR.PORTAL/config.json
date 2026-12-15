@@ -1,0 +1,14 @@
+{
+  "application_name": "SIVA",
+  "internal_name": "SIVA",
+  "release_channel": "Version Original SIVA",
+  "database": "data/edr.db",
+  "dashboard_host": "0.0.0.0",
+  "dashboard_port": 8888,
+  "event_retention_days": 30,
+  "server_url": "",
+  "ingest_token": "",
+  "transport_require_https": false,
+  "remote_log_backup_path": "Bakup-Logs",
+  "antimalware_hashes_file": "malware_hashes.json"
+}

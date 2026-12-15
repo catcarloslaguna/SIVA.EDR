@@ -1,0 +1,20 @@
+{
+  "application_name": "SIVA EDR",
+  "internal_name": "SIVA",
+  "release_channel": "Version Original SIVA",
+  "poll_interval_seconds": 1,
+  "hash_max_bytes": 52428800,
+  "database": "data/edr.db",
+  "server_url": "",
+  "ingest_token": "",
+  "send_timeout_seconds": 5,
+  "transport_require_https": true,
+  "upload_batch_size": 100,
+  "policy_refresh_seconds": 2,
+  "heartbeat_seconds": 30,
+  "blocking_enabled": true,
+  "antimalware_enabled": true,
+  "antimalware_hashes_file": "malware_hashes.json",
+  "antimalware_quarantine_enabled": true,
+  "antimalware_quarantine_path": "data/quarantine"
+}

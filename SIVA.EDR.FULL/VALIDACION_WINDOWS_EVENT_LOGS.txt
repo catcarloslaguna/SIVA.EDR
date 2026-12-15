@@ -1,0 +1,49 @@
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+SIVA EDR - VALIDACION DE WINDOWS EVENT LOGS NATIVOS
+Carlos Enrique Miguel Martinez 2027-2030
+Fecha: 2026-10-19
+
+RESULTADOS DEMOSTRADOS
+- EvtOpenChannelEnum enumero 1273 canales en el equipo de desarrollo.
+- EvtQuery y EvtRender recuperaron tres eventos reales del canal Application.
+- Los eventos recuperados conservaron Event ID, Provider, Channel y EventRecordID.
+- EvtSubscribe establecio suscripciones pull en Application, System, Setup, ForwardedEvents,
+  PowerShell/Operational, TaskScheduler/Operational y Windows Defender/Operational.
+- La normalizacion XML, la migracion SQLite, la importacion EVTX controlada, los filtros,
+  la deduplicacion y la restriccion HTTPS se validaron mediante pruebas automatizadas.
+
+FUENTES NO MARCADAS COMO DEMOSTRADAS EN ESTA SESION
+- Security: acceso denegado, error de Windows 5. Requiere permisos apropiados o ejecucion elevada.
+- Sysmon/Operational: canal no disponible, error 15007. Sysmon no esta instalado en este equipo.
+- Consulta de politica de auditoria: privilegio insuficiente, error 1314.
+- La creacion controlada de un evento Application fue rechazada por permisos de la sesion.
+
+VALIDACION OPERATIVA PENDIENTE EN CONSOLA ELEVADA
+1. Iniciar dashboard y agente actualizados.
+2. Ejecutar: powershell -ExecutionPolicy Bypass -File .\Validate-SIVA-EventLogs.ps1
+3. Para incluir servicio: powershell -ExecutionPolicy Bypass -File .\Validate-SIVA-EventLogs.ps1 -IncludeServiceInstall
+4. Esperar dos ciclos del agente.
+5. Consultar Logs y Eventos de Seguridad por fecha y por Event ID.
+6. Confirmar 4625, 4688 o Sysmon 1 y 7045 o 4697.
+7. Verificar en Equipos que cada canal cambie de subscribed_waiting_validation a validated_receiving_events.
+
+CRITERIO
+Una fuente solo se considera demostrada cuando el agente recibe al menos un evento real de ese canal.
+La existencia del canal o la creacion de una suscripcion no equivale a cobertura validada.

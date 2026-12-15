@@ -1,0 +1,739 @@
+# -*- coding: utf-8 -*-
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⣤⣄⣀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⣾⣿⠏⠀⠈⠲⣤⣄⣀⠈⠙⠛⠿⠿⣿⣿⣿⣿⠇⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠈⢸⣿⣿⠀⠀⠀⠛⠈⠻⣿⣿⣶⣦⣤⣀⡀⠀⠉⠉⢂⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠘⡈⠿⣿⡄⠀⠀⠀⠀⠀⢈⡟⠛⠛⠛⣛⡛⠛⠒⣦⡀⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣦⣌⡙⠲⢤⣀⣠⣴⣿⡇⠀⠀⠀⠈⠁⠀⢀⣿⡗⠸
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣿⣿⣶⣤⣉⠙⠻⠿⣿⣄⡀⠀⠀⠀⣠⣾⡿⢁⠃
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⠉⠿⢿⣿⣿⣿⣷⣶⣤⣌⣉⣙⠛⠛⠛⢋⠐⠁⠀
+# ⠀⠀⠀⠀⠀⠀⢀⣀⡀⡿⠄⠘⠠⢀⠌⠉⠛⠻⠿⢿⣿⣿⣿⣿⡟⠁⠀⠀⠀⠀
+# ⠀⣀⣤⣶⣾⣿⣿⣿⢻⣷⣀⠁⠀⡀⠀⠂⠤⢀⡀⡀⠀⠘⢹⡿⠀⠀⠀⠀⠀⠀
+# ⠙⢿⣿⣿⣿⣿⣿⣿⣧⡻⣿⣷⣤⣀⠁⠐⠀⠀⠰⠀⣀⣀⣼⠁⠀⠀⠀⠀⠀⠀
+# ⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣮⣛⢿⣿⣿⣷⣦⣤⣤⣤⣤⣾⢣⣦⡀⠀⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠙⠻⣿⣿⣿⣿⣿⣿⣾⣭⣽⣟⣛⣛⣛⣻⣥⣿⣿⣿⣦⠀⠀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀
+# ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠛⠿⠿⠿⣿⣿⣿⣿⣿⣿⠿⠿⠓⠀⠀
+# SIVA EDR
+# Carlos Enrique Miguel Martinez 2027 - 2030
+SIVA - CONTROL DE CAMBIOS
+Propietario: Carlos Enrique Miguel Martinez
+Nombre interno: SIVA
+Registro interno vigente: Version Original SIVA
+
+2027 - Version Original SIVA
+- El producto deja de utilizar la denominacion BETA y adopta Version Original SIVA.
+- La vigencia de propiedad se actualiza a Carlos Enrique Miguel Martinez 2027 - 2030.
+- El agente crea la tarea SIVA EDR al iniciar Windows, ejecutada como SYSTEM sin requerir inicio de sesion.
+- La tarea queda habilitada, se inicia al instalar y reintenta el proceso cada minuto si se detiene.
+- El Portal aplica el mismo modelo persistente mediante la tarea SIVA EDR Portal.
+
+2027 - Mantenimiento y credenciales en instaladores
+- Los instaladores del agente y Portal permiten Instalar, Reparar o Desinstalar.
+- La desinstalacion permite conservar los datos operativos o eliminarlos expresamente.
+- El Portal solicita usuario y contrasena administradora durante la instalacion o reparacion.
+- La credencial se almacena con PBKDF2-HMAC-SHA256, sal aleatoria y 310000 iteraciones; no se guarda la contrasena en texto visible.
+- Las tareas persistentes se administran mediante la API oficial del Programador de tareas y no mediante edicion manual del Registro.
+
+2027 - Validacion real de disponibilidad del Portal
+- Las tareas del agente y Portal permiten iniciar y continuar aun cuando el equipo funciona con bateria.
+- El instalador espera hasta 75 segundos a que el puerto local del Portal responda antes de declarar exito.
+- Si el Portal no escucha, se muestra el estado detallado de la tarea programada para diagnostico.
+- Tras validar el puerto, el instalador abre automaticamente el acceso local en el navegador.
+- La tarea ejecuta Start-SIVA-Portal.ps1 con ruta y directorio de trabajo explicitos bajo SYSTEM.
+- La salida y los errores del servidor se conservan en ProgramData\SIVA EDR\Portal\logs\portal.log.
+
+2026-11-04 - Banner CDC Linux 1.1.4
+- Se corrigio un caracter invalido al inicio de los scripts de banner.
+- El banner se muestra una vez por cada terminal interactiva y sesion SSH, sin heredarse como mostrado entre terminales.
+- Se agrego compatibilidad con bash.bashrc, bashrc y configuraciones globales de Zsh.
+- La alerta grafica espera la sesion D-Bus y X11 o Wayland antes de usar notify-send.
+- Se agregaron alternativas con Zenity o Xmessage y un log de diagnostico por usuario.
+- La notificacion identifica al CDC y conserva mensajes ASCII compatibles.
+
+2026-11-04 - Modularizacion SIVA EDR
+- Se separo el Portal, el agente Windows, el agente Linux y el desarrollo completo.
+- Los modulos se generan sin tokens, contrasenas, bases de datos ni identidades de endpoint.
+- Se agregaron instrucciones independientes de activacion y diagnostico.
+- SIVA.EDR.FULL permanece como implementacion principal para desarrollo y validacion.
+
+2026-11-03 - Proteccion de sesiones privilegiadas Linux
+- El agente Linux 1.1.3 registra la cadena de procesos padre para cada ejecucion.
+- Los comandos iniciados mediante sudo, sudoedit, su, doas o pkexec conservan la deteccion y la alerta.
+- El agente no termina el proceso hijo ni la terminal, escritorio o sesion SSH que lo origino.
+- Las ejecuciones directas sin un iniciador privilegiado conservan la politica de bloqueo seguro configurada.
+
+2026-11-03 - Identidad de sesion Linux
+- El agente Linux 1.1.2 conserva el modo de bloqueo seguro.
+- Se agrego un banner textual para sesiones SSH y terminales locales.
+- Se agrego una notificacion de estado al iniciar el escritorio grafico mediante XDG Autostart.
+- El instalador configura los banners globalmente y el desinstalador los retira.
+
+2026-11-03 - Bloqueo seguro para Linux
+- Se agrego el modo safe como comportamiento predeterminado del agente Linux 1.1.1.
+- SSH, SFTP, SCP, FTP, RDP, servicios de red, shells y procesos de escritorio nunca se terminan.
+- El bloqueo automatico queda limitado a Nmap, herramientas SMB, Ncat/Netcat y herramientas explicitas de credenciales.
+- Reglas genericas, herramientas remotas y transferencias generan alerta sin interrumpir la conectividad.
+- Las reglas USR permanecen en modo alerta en Linux salvo habilitacion avanzada explicita en la configuracion local.
+
+2026-11-03 - Correccion multiequipo y alertas Linux
+- Se elimino endpoint.id y su metadato de todos los paquetes de despliegue.
+- Windows y Linux regeneran su identidad si detectan que el directorio del agente fue copiado a otro equipo.
+- El agente Linux 1.1.0 incorpora perfiles integrados para Nmap, SMB, Ncat, Curl, herramientas remotas y otros comandos.
+- Las reglas centrales modificadas controlan severidad, estado y bloqueo de sus equivalentes Linux.
+- Un bloqueo Linux confirmado genera tambien RESP-001 para mostrar la respuesta en el dashboard.
+- El intervalo de captura procfs se redujo a 250 ms para disminuir la perdida de procesos breves.
+- La vista Equipos muestra primero el inventario y despues la distribucion de reglas, permitidos y aislados.
+- En dispositivos moviles el menu es plegable, el inventario utiliza tarjetas y los botones se acomodan por columnas.
+- Comentarios, estados y descripciones ajustan automaticamente sus lineas sin desbordar la pantalla.
+
+2026-11-03 - Protocolo TELESTO
+- Se agrego un Easter Egg de atribucion en el acceso al dashboard.
+- Al escribir TELESTO tres veces consecutivas se muestra a Carlos Enrique Miguel Martinez como creador de SIVA EDR.
+- El protocolo no omite, modifica ni reemplaza la autenticacion del dashboard.
+
+2026-11-02 - Agente multiplataforma SIVA EDR Linux 1.0.0
+- Se agrega un agente Linux nativo basado en Python 3 y systemd, sin Wine ni librerias externas.
+- Soporta Ubuntu, Debian, Kali Linux, Linux Mint, Pop!_OS, Fedora, RHEL, Rocky, AlmaLinux, CentOS, Arch, Manjaro, EndeavourOS, openSUSE y SUSE Linux Enterprise.
+- El instalador selecciona apt, dnf, yum, pacman o zypper segun /etc/os-release.
+- Registra distribucion, version, kernel, arquitectura, hostname, IPv4 y usuario en el dashboard central.
+- Monitorea procesos mediante /proc, descarga reglas y hashes, aplica bloqueo SIGTERM y cuarentena SHA-256.
+- Mantiene cola local ante fallas de red y reporta inventario de cuarentena en heartbeat.
+- HTTP remoto requiere la opcion explicita --allow-http; HTTPS permanece como valor recomendado.
+- Se genera el paquete independiente siva-edr-linux_v1.0.0.zip.
+
+2026-10-20 - Reporte ejecutivo antimalware
+- El reporte ejecutivo incorpora metricas de hashes, cuarentena, alertas antimalware y equipos afectados.
+- Se agrega el inventario completo de indicadores SHA-256 con comentario, fuente y fechas.
+- Se agregan los archivos en cuarentena con endpoint, IP, ruta original, hash, tamano y disponibilidad.
+- Se agrega la actividad MAL mas reciente con regla, severidad, archivo y SHA-256.
+- Los nuevos apartados permanecen contraidos y se revelan al explorarlos, igual que el resto del reporte.
+
+2026-10-20 - Cuarentena inmediata por indicador SHA-256
+- Un hash nuevo publicado desde Indicadores de malware se distribuye a los endpoints activos.
+- Al recibirlo, el agente revisa inmediatamente todas las rutas antimalware vigiladas.
+- Una coincidencia MAL-001 se mueve a cuarentena sin esperar que el archivo cambie ni al siguiente ciclo de archivos.
+- Los archivos coincidentes creados posteriormente tambien se ponen en cuarentena automaticamente.
+- La consulta de politica se reduce a dos segundos en la configuracion principal del laboratorio.
+- El evento reporta policy_hash_match, policy_hash_action, quarantined y quarantine_path.
+
+2026-10-20 - Reparacion de la cuenta administradora inicial
+- Se elimina la cuenta heredada edr-siva-001 y se conserva unicamente el usuario administrador.
+- Si initial_administrator_password.txt falta, esta vacio o no coincide con el hash almacenado, se genera una contraseña nueva.
+- La contraseña regenerada actualiza dashboard_auth.json y se valida antes de iniciar el dashboard.
+- El archivo inicial contiene siempre usuario, contraseña y rol mientras permanezca en el servidor.
+
+2026-10-19 - Etiqueta final del menu contextual
+- La opcion de analisis de archivos muestra exactamente: Analizar con SIVA EDR.
+
+2026-10-19 - Normalizacion ASCII de mensajes
+- Los mensajes visibles y operativos de Python, PowerShell, BAT, JSON y HTML se presentan sin acentos ni signos invertidos.
+- La salida externa de netsh se normaliza a ASCII antes de mostrarse en el agente y dashboard.
+- Se conserva sin cambios el banner de propiedad incluido al inicio de los scripts.
+- La validacion automatizada confirma que no quedan caracteres acentuados en los mensajes de ejecucion.
+
+2026-10-19 - Correccion de aislamiento de endpoints
+- Las exclusiones de la IPv4 del servidor central se generan como listas CIDR validas para Windows Defender Firewall.
+- Se excluyen las direcciones IPv4 reservadas que netsh rechaza en intervalos de aislamiento.
+- El bloqueo IPv6 utiliza dos prefijos validos que cubren el espacio IPv6 completo.
+- La salida localizada de netsh se decodifica correctamente y ya no presenta texto mojibake.
+- Se agregaron pruebas de cobertura, exclusion del servidor y decodificacion de errores.
+
+2026-10-19 - Administracion de equipos sin conexion
+- La vista Equipos incorpora filtros Todos, Conectados y Sin conexion.
+- Los registros sin conexion pueden darse de baja con confirmacion explicita.
+- La baja conserva eventos y alertas historicas y elimina inventario, historial del sistema y acciones pendientes del endpoint.
+- El servidor impide dar de baja un equipo que continua conectado.
+- Si un agente dado de baja vuelve a comunicarse, se registra nuevamente con su identidad persistente.
+
+2026-10-19 - Estados de acceso y aislamiento sin sincronizacion
+- Distribucion de reglas separa visualmente equipos permitidos y equipos aislados o bloqueados.
+- Un endpoint aislado conserva heartbeat y recuperacion, pero rechaza actualizacion y publicacion de politicas hasta ser recuperado.
+- El servidor rechaza solicitudes manuales de actualizacion dirigidas a endpoints aislados.
+- Logs y Eventos de Seguridad abre sin filtros heredados de otras vistas.
+- La recuperacion reconoce como resultado correcto el mensaje localizado de netsh cuando las reglas ya no existen.
+
+2026-10-19 - Guia integral de pruebas
+- Se agrego coamndos prueba.txt con inicio, conectividad, token, agente, validaciones, simulaciones, pruebas no destructivas, analisis de archivos y apagado.
+- Test-SIVA-Rule.ps1 utiliza primero bin\SIVA-RuleTester.exe y conserva .venv38 como alternativa de desarrollo.
+- Las simulaciones documentadas no ejecutan los comandos representados.
+
+2026-10-19 - Configuracion automatica para despliegue manual de agentes
+- El dashboard detecta su IPv4 LAN y genera agent-config.json con URL, puerto y token activos.
+- La configuracion de agentes puede descargarse desde Distribucion de reglas.
+- start_agent.bat importa agent-config.json sin reemplazar la configuracion funcional del endpoint.
+- start_dasboard.bat valida privilegios administrativos y habilita TCP/8888 en el perfil privado con la regla SIVA EDR Dashboard 8888.
+- El puerto entrante se habilita unicamente en el servidor central, no en los endpoints.
+
+REPORTE EJECUTIVO HTML - 2026-10-16
+-------------------------------------
+- Indicadores ejecutivos, severidades y actividad temporal permanecen siempre visibles.
+- Solo los apartados de detalle conservan controles para expandir y contraer contenido.
+- Se sustituyo el logotipo por el icono azul proporcionado para la identidad final del reporte.
+- El reporte inicia con todas las secciones contraidas y revela datos conforme se exploran.
+- Se agregaron controles para expandir o contraer todos los apartados.
+- La impresion abre automaticamente las secciones para incluir el contenido completo.
+- Se incorporo el logotipo azul de SIVA como imagen embebida para uso sin conexion.
+- Se agrego la descarga de un reporte ejecutivo con la identidad visual de SIVA EDR.
+- El reporte conserva el periodo seleccionado: 60 minutos, 6 horas, 12 horas o 24 horas.
+- Incluye metricas, severidades, tendencia, controles, fuentes, procesos, equipos y usuarios.
+- El archivo HTML puede abrirse sin conexion, imprimirse o guardarse como PDF.
+
+GRAFICA DE RIESGO EN TIEMPO REAL - 2026-10-16
+------------------------------------------------
+- Se corrigio el limite temporal que devolvia NULL y dejaba las cuatro series en cero.
+- La vista predeterminada muestra los ultimos 60 minutos en intervalos de 1 minuto.
+- Se agregaron periodos opcionales de 6 horas y 24 horas.
+- Se agrego el periodo de 12 horas con intervalos de 30 minutos.
+- El dashboard consulta alertas nuevas y actualiza sus vistas cada 5 segundos.
+- Se conservan las lineas independientes para riesgo critico, alto, medio y bajo.
+
+APAGADO COMPLETO DEL MODULO - 2026-10-15
+----------------------------------------
+- close_edr.bat detiene agente, dashboard, notificador, analizador de archivos, probador de reglas e instalador.
+- Finaliza la instancia activa de la tarea programada SIVA Agent sin eliminar su registro.
+- Detecta y termina procesos Python unicamente cuando fueron iniciados desde la carpeta SIVA.EDR.
+- Verifica que no permanezcan componentes SIVA activos y que el puerto 8888 quede liberado.
+- Conserva base de datos, configuracion, reglas, hashes, cuarentena y registros.
+
+MENU LATERAL NATIVO DEL DASHBOARD - 2026-10-15
+----------------------------------------
+- La navegacion principal se traslado de la cabecera a una barra lateral fija basada en la experiencia visual de CDC.
+- Las opciones se agrupan en Vista general, Monitoreo, Administracion y Ayuda.
+- El encabezado superior conserva el estado del producto y el control de sonido.
+- En pantallas pequenas, el menu lateral se abre mediante un boton y se cierra despues de seleccionar una vista.
+- El diseno nativo se oculta cuando CDC aplica su propia envolvente para evitar menus duplicados.
+- Se conservaron todas las funciones, filtros, editores, tablas y controles existentes.
+
+RECUPERACION DEL INICIADOR AUTONOMO VALIDADO - 2026-10-15
+----------------------------------------
+- Se recupero el flujo funcional del iniciador usado en la version de referencia de Lifehacker\EDR.
+- El iniciador detecta la IPv4 principal, conserva o genera el token y sincroniza config.json sin eliminar opciones actuales.
+- El dashboard se inicia primero, se espera su disponibilidad y se valida el token antes de activar el agente.
+- Se muestran las direcciones local y LAN del dashboard al terminar.
+- No se modifico el diseno del dashboard.
+
+ARRANQUE AUTONOMO DEL MODULO EDR - 2026-10-15
+----------------------------------------
+- iniciador.bat deja de depender de SIVA.CONSOLE y activa el dashboard y el agente del propio modulo.
+- start_dasboard.bat sincroniza el token activo con data\ingest.token antes de iniciar el servidor.
+- start_agent.bat valida el servidor local configurado y muestra una indicacion precisa si no responde.
+- config.json utiliza http://127.0.0.1:8888 para el agente instalado en la misma PC.
+- iniciador.py reproduce el mismo flujo independiente mediante los iniciadores BAT.
+- No se modifico el diseno del dashboard.
+
+COMPATIBILIDAD DEL INICIADOR CON PYTHON - 2026-10-15
+----------------------------------------
+- Los iniciadores seleccionan Python 3.13, 3.12 o 3.11 y evitan cargar el proyecto con Python 3.8.
+- La consola admite tomllib nativo y conserva tomli como compatibilidad para Python anterior a 3.11.
+- Los paquetes de despliegue incluyen iniciador.py ademas de iniciador.bat.
+- La documentacion describe el requisito de version y la seleccion automatica del interprete.
+- No se modifico el diseno del dashboard.
+
+RUTAS DE PERFIL, TEMPORALES Y COMPARTIDAS - 2026-10-12
+----------------------------------------
+- El recolector revisa APPDATA, LOCALAPPDATA, TEMP, TMP, ALLUSERSPROFILE, PUBLIC y HOMESHARE para artefactos de acceso remoto.
+- PROC-089 alerta cuando AnyDesk, TeamViewer, RustDesk u otra herramienta soportada se ejecuta desde perfiles, temporales, rutas publicas o recursos UNC.
+- Las alertas de producto existentes se conservan para identificar la herramienta exacta.
+- Se agregaron pruebas para variables CMD, variables PowerShell, rutas expandidas y recursos compartidos.
+- No se modifico el diseno del dashboard.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v86.zip.
+
+COBERTURA HOMOGENEA DE ACCESO REMOTO - 2026-10-12
+----------------------------------------
+- Se aplico deteccion por proceso, comando, instalacion y ruta a AnyDesk, TeamViewer y RustDesk.
+- PROC-074 cubre AnyDesk, PROC-087 TeamViewer y PROC-088 RustDesk.
+- Se supervisan Program Files, Program Files (x86), LOCALAPPDATA y APPDATA segun cada producto.
+- Se reconocen rutas expresadas mediante LOCALAPPDATA, APPDATA, USERPROFILE y variables de PowerShell.
+- PROC-070 conserva la cobertura generica para AeroAdmin, DWAgent, MeshAgent y ScreenConnect.
+- No se modifico el diseno del dashboard.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v85.zip.
+
+COBERTURA DE ZENMAP - 2026-10-11
+----------------------------------------
+- PROC-021 reconoce pythonw.exe cuando se ejecuta desde Nmap\zenmap\bin y carga zenmapGUI.App.
+- El recolector supervisa la carpeta Nmap, nmap.exe y el ejecutable Python de Zenmap en Program Files y Program Files (x86).
+- Se agregaron pruebas positivas y negativas para evitar alertas sobre ejecuciones normales de pythonw.exe.
+- No se modifico el diseno del dashboard.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v84.zip.
+
+FORTALECIMIENTO DE REGLAS Y PARIDAD DE ESCANERES - 2026-10-11
+----------------------------------------
+- No se modifico el diseno ni la navegacion del dashboard.
+- Nmap y Advanced IP Scanner utilizan la misma funcion de evaluacion para ejecucion directa, instaladores, CMD, PowerShell, WinGet, Chocolatey, Scoop y MSI.
+- PROC-021 consolida la instalacion y ejecucion de Nmap; PROC-023 se retiro por ser duplicada.
+- PROC-024 conserva la misma cobertura para Advanced IP Scanner y solo cambia la identidad de la regla.
+- Se agregaron PROC-077 a PROC-086 para manipulacion de auditoria, borrado USN, persistencia IFEO, extraccion de NTDS, DCSync, servicios y tareas remotas, Rclone y ejecucion oculta.
+- Se agrego tools\rule_health.py para revisar duplicados, expresiones regulares y distribucion del catalogo.
+- Las reglas se validaron con 59 pruebas automatizadas.
+- Referencias metodologicas: MITRE ATT&CK, Microsoft Sysmon/Event 4688 y SigmaHQ.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v83.zip.
+
+IDENTIDAD BETA - 2026-10-11
+----------------------------------------
+- Todos los registros internos de version utilizan la etiqueta Version Original SIVA.
+- La version numerica se conserva solamente para compatibilidad de archivos ejecutables y paquetes.
+- La nomenclatura de respaldos incrementales no fue modificada.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v77.zip.
+
+MEJORA MULTIENDPOINT E INDICADORES - 2026-10-11
+----------------------------------------
+- Cada agente se registra con un identificador estable independiente del hostname.
+- Equipos clonados o con nombres repetidos dejan de sobrescribirse en la pestana Equipos.
+- La recepcion de telemetria tambien registra o actualiza al endpoint.
+- La pestana Indicadores de malware muestra el inventario completo y admite comentarios editables.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v78.zip.
+
+MENU CONTEXTUAL AL INICIAR - 2026-10-11
+----------------------------------------
+- El agente registra o repara el menu contextual de analisis en cada inicio.
+- Un error del registro no interrumpe el monitoreo del endpoint.
+- La informacion del producto ya no muestra nombres de respaldos internos.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v79.zip.
+
+REGISTRO CONFIABLE DE MULTIPLES AGENTES - 2026-10-11
+Respaldo previo: bakups\20260913_EDR_implementacion_v82.zip
+
+Cambios implementados:
+- Identidad aleatoria, persistente y exclusiva para cada instalacion del agente.
+- Se elimina la dependencia principal de MachineGuid para evitar colisiones en clones.
+- El iniciador valida servidor, puerto y token antes de ejecutar el agente.
+- El instalador comprueba la comunicacion antes de completar la instalacion.
+- Configure-SIVA-Agent.ps1 valida el servidor y el token antes de guardar cambios.
+- data\agent-status.json registra el ultimo resultado de politica o heartbeat.
+- La consola del agente informa su identidad, servidor y errores de heartbeat.
+
+NAVEGACION AGRUPADA Y SIMPLIFICACION DE EQUIPOS - 2026-10-11
+Respaldo previo: bakups\20260913_EDR_implementacion_v81.zip
+
+Cambios implementados:
+- Las vistas se agruparon en los menus Monitoreo, Administracion y Ayuda.
+- Resumen permanece como acceso directo principal.
+- Se retiro Identificador del agente de la tabla visible de Equipos.
+- Fecha de implementacion se renombro Fecha de activacion en equipo.
+- Se conservaron rutas, funciones, filtros y controles existentes.
+
+VISIBILIDAD CENTRAL DE CUARENTENA - 2026-10-11
+Respaldo previo: bakups\20260913_EDR_implementacion_v80.zip
+
+Cambios implementados:
+- Nueva pestana Cuarentena en el dashboard.
+- El agente informa un inventario limitado de archivos aislados en cada heartbeat.
+- La consola muestra equipo, IP, rutas, SHA-256, tamano, fecha y estado del archivo.
+- La consulta es de solo lectura y no expone acciones remotas de restauracion o borrado.
+- Se agregaron validaciones automatizadas para inventario local y consolidacion central.
+
+VERSION 1.9.5 - 2026-10-11
+----------------------------------------
+- Opcion "Analizar con SIVA EDR" en el menu contextual de archivos.
+- Nuevo escaner bajo demanda que reutiliza hashes, heuristicas, Defender y cuarentena configurada.
+- Los analisis manuales se guardan como eventos file_scan y se envian al servidor central.
+- Registro del menu por usuario sin requerir privilegios administrativos adicionales.
+- Instalador, compilacion y paquetes actualizados con SIVA-File-Scanner.exe.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v76.zip.
+
+VERSION 1.9.4 - 2026-10-11
+----------------------------------------
+- Nueva pestana Indicadores de malware para administrar hashes SHA-256.
+- Alta, edicion, eliminacion, busqueda, descripcion y fuente de cada indicador.
+- Validacion estricta de 64 caracteres hexadecimales y prevencion de duplicados.
+- Los hashes se incorporan a la politica central y se distribuyen a los endpoints.
+- El agente actualiza los indicadores remotos sin reinicio y recarga cambios locales.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v75.zip.
+
+VERSION 1.9.3 - 2026-10-10
+----------------------------------------
+- El codigo, los recursos y los paquetes compilados se consolidaron como desarrollo principal.
+- La suite interna adopto nomenclatura productiva: validation, run_validations.py y validar_desarrollo.cmd.
+- Solo el probador de reglas conserva referencias Test o Tester por su funcion explicita.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v72.zip.
+- README.txt fue reorganizado como manual operativo productivo.
+- README.md fue ampliado como descripcion publicable del proyecto, arquitectura y despliegue.
+- Respaldo documental previo conservado como 20260913_EDR_implementacion_v73.zip.
+- Dependencias de ejecucion y compilacion alineadas con el entorno productivo validado.
+- preparar-desarrollo.cmd corregido para Python 3.8 y una instalacion reproducible.
+- Banner completo agregado a los iniciadores separados y al empaquetador oficial.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v74.zip.
+
+VERSION 1.9.2 - 2026-10-09
+----------------------------------------
+- Cola antimalware entre ciclos para evitar archivos omitidos por el limite.
+- Validacion estructural y de codificacion UTF-8 para politicas remotas.
+- Compilacion reproducible con icono local y Python configurable.
+- Pruebas aisladas mediante run_tests.py y dos suites de regresion nuevas.
+- Dependencias de desarrollo actualizadas y scripts con identidad SIVA.
+- Se conservaron la pestana Malware, el dashboard, las reglas y los mensajes actuales.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v71.zip.
+
+VERSION 1.9.1 - 2026-10-09
+----------------------------------------
+- Nueva pestana Malware con alertas exclusivas de esa categoria.
+- Filtros adicionales por severidad, proceso, equipo, usuario, IP y fechas.
+- Exportacion CSV de la vista Malware conservando sus filtros.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v70.zip.
+
+VERSION 1.9.0 - 2026-10-09
+----------------------------------------
+- Nueva pestana Alertas por equipo con ranking de endpoints expuestos.
+- Conteos por severidad critica, alta, media y baja para cada equipo.
+- Acceso directo desde el ranking a las alertas filtradas del endpoint.
+- La vista general de alertas prioriza criticidad y carga hasta 500 registros.
+- La API de alertas admite hasta 2000 registros por consulta.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v69.zip.
+
+ACTUALIZACION 1.8.9 - 2026-10-08
+----------------------------------------
+- Se restauraron start_agent.bat y start_dasboard.bat para despliegues separados.
+- iniciador.bat permanece disponible para activar Dashboard y Agente juntos.
+- README.txt reorganizado con formas de inicio, ejemplos y archivos principales.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v68.zip.
+
+VERSION 1.8.9 - 2026-10-08
+----------------------------------------
+- iniciador.bat es el unico punto de arranque del producto.
+- El iniciador activa el Dashboard central en el puerto 8888 y el Agente de endpoint.
+- Se evita abrir una segunda instancia si alguno de los componentes ya esta activo.
+- Se retiraron start_agent.bat y start_dasboard.bat para evitar modos de arranque ambiguos.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v67.zip.
+
+VERSION 1.8.8 - 2026-10-08
+----------------------------------------
+- Inicio separado para servidor central y endpoints protegidos.
+- start_dasboard.bat inicia exclusivamente el dashboard en el puerto 8888.
+- start_agent.bat valida server_url y el token antes de iniciar el agente.
+- iniciador.bat conservado para compatibilidad con laboratorios locales.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v66.zip.
+
+VERSION 1.8.7 - 2026-10-08
+----------------------------------------
+- Panel de filtros contraido de forma predeterminada en Alertas y Eventos.
+- Boton Mostrar filtros incorporado para desplegar las opciones bajo demanda.
+- El control cambia a Ocultar filtros cuando el panel esta abierto.
+- La cantidad de filtros activos permanece visible con el panel cerrado.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v65.zip.
+
+VERSION 1.8.6 - 2026-10-08
+----------------------------------------
+- Iniciador fijado al puerto 8888 para dashboard, configuracion y navegador.
+- Apertura del navegador condicionada a una respuesta HTTP valida del dashboard.
+- Comandos largos resumidos en las tablas de Alertas y Eventos.
+- Ventana de detalle incorporada para consultar y copiar el comando completo.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v64.zip.
+
+VERSION 1.8.5 - 2026-10-08
+----------------------------------------
+- Mensaje de bloqueo simplificado en dos bloques de lectura.
+- Resultado presentado como Actividad bloqueada por EDR INTELIGENCIA SIVA.
+- Instruccion al usuario actualizada para comunicar el numero de evento al CDC.
+- Contacto extenso retirado del aviso para conservar una ventana compacta.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v63.zip.
+
+VERSION 1.8.4 - 2026-10-08
+----------------------------------------
+- Ventana de bloqueo compactada para mostrar la informacion completa.
+- Tipografia, margenes, encabezado, resumen y botones reducidos.
+- Mensaje institucional dividido visualmente sin cambiar su texto exacto.
+- Centrado calculado despues de obtener las dimensiones finales de la ventana.
+- Apertura inicialmente oculta para evitar que la alerta aparezca antes de centrarse.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v62.zip.
+
+VERSION 1.8.3 - 2026-10-08
+----------------------------------------
+- Mensaje de bloqueo unificado en el motor de respuesta y el notificador.
+- Contacto actualizado con nombre, correo electronico y telefono.
+- Instruccion de actividad autorizada corregida para remitir el numero de evento a EDR INTELIGENCIA SIVA.
+- Detalle de respuesta exitoso limitado al mensaje institucional exacto.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v61.zip.
+
+VERSION 1.8.2 - 2026-10-08
+----------------------------------------
+- Galeria de funcionamiento convertida en un flujo visual de tres etapas.
+- Imagenes mas grandes y adaptables para escritorio, tableta y movil.
+- Cada etapa documenta entrada, procesamiento y salida.
+- Visor ampliado disponible con clic sobre la miniatura.
+- Cierre del visor mediante boton, clic exterior o tecla Escape.
+- Respaldo previo conservado como 20260913_EDR_implementacion_v60.zip.
+
+VERSION 1.8.1 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v59.zip
+
+Tipo de cambio:
+Actualizacion del mensaje de bloqueo y modo de ejecucion del agente.
+
+Cambios implementados:
+- Mensaje de bloqueo reducido al nombre y correo del responsable.
+- Numero telefonico eliminado de todas las alertas de bloqueo.
+- Agente restaurado a ejecucion con consola visible.
+
+VERSION 1.8.0 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v57.zip
+
+Tipo de cambio:
+Ampliacion funcional, operativa y de seguridad de SIVA.
+
+Cambios implementados:
+- Cuenta unica administrador con rol administrador.
+- Mensaje de bloqueo y contacto institucional actualizados.
+- Banner de propiedad estandarizado en scripts editables.
+- Agente compilado en modo background sin consola visible.
+- Reglas PROC-074, PROC-075 y PROC-076 para AnyDesk.
+- Trece categorias para alertas y reglas, con estructura modular.
+- Galeria de funcionamiento agregada a Informacion del producto.
+- Filtro de alertas por rango de fechas y boton Aceptar.
+- Backup mensual automatico de alertas en data/log_backups.
+- Texto descriptivo principal actualizado.
+
+VERSION 1.7.8 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v56.zip
+
+Tipo de cambio:
+Cambio del puerto predeterminado del dashboard.
+
+Cambios implementados:
+- Dashboard configurado para escuchar en el puerto 8888.
+- Iniciador, instalador y configurador de servidor actualizados.
+- Ejemplos y documentacion operativa adaptados al puerto 8888.
+
+VERSION 1.7.7 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v55.zip
+
+Tipo de cambio:
+Rediseno horizontal del formulario de acceso.
+
+Cambios implementados:
+- Identidad e icono SIVA colocados en el panel izquierdo.
+- Campos de usuario y contrasena colocados en el panel derecho.
+- Adaptacion vertical automatica para pantallas pequenas.
+
+VERSION 1.7.6 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v54.zip
+
+Tipo de cambio:
+Integracion del icono de identidad SIVA en la consola web.
+
+Cambios implementados:
+- Icono institucional agregado al formulario de inicio de sesion.
+- Icono agregado junto al titulo principal del dashboard.
+- Favicon servido desde el propio dashboard.
+- Recurso incluido dentro del ejecutable para despliegue independiente.
+- Icono aplicado al ejecutable SIVA-Dashboard.exe.
+
+VERSION 1.7.5 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v53.zip
+
+Tipo de cambio:
+Actualizacion de identidad visual del dashboard.
+
+Cambios implementados:
+- Tema principal negro, rojo carmesi y blanco.
+- Fondo reticulado y lineas de escaneo con reflejos rojos discretos.
+- Navegacion, botones, bordes, titulos y estados activos en rojo.
+- Tarjetas, tablas, formularios y acceso adaptados al nuevo tema.
+- Graficas de barras, tendencia y severidad actualizadas a la nueva paleta.
+- Colores semanticos de severidad conservados para facilitar la priorizacion.
+
+Validacion:
+- JavaScript y estilos integrados en el ejecutable del dashboard.
+- Pruebas automatizadas y recompilacion de componentes.
+
+VERSION 1.7.4 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v52.zip
+
+Tipo de cambio:
+Actualizacion del iniciador unificado de SIVA.
+
+Cambios implementados:
+- iniciador.bat valida SIVA-Dashboard.exe y SIVA-Agent.exe.
+- Detecta la IPv4 activa sin utilizar una direccion fija de laboratorio.
+- Genera y reutiliza un token de ingesta criptograficamente aleatorio.
+- Oculta el token durante la ejecucion del iniciador.
+- Genera config.json con bloqueo y proteccion antimalware actualizados.
+- Inicia Dashboard y Agente en procesos separados.
+- Abre el dashboard local en el navegador predeterminado.
+- Muestra las direcciones local y de red y las credenciales iniciales disponibles.
+
+Validacion:
+- Rutas y nombres SIVA comprobados.
+- Configuracion alineada con la version actual del agente.
+- Pruebas automatizadas, Python, PowerShell y JavaScript validados.
+
+VERSION 1.7.3 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v51.zip
+
+Tipo de cambio:
+Consolidacion total de identidad SIVA y firma de codigo fuente.
+
+Cambios implementados:
+- Se eliminaron las referencias vigentes a identidades anteriores.
+- Producto, proyecto, mensajes, metadatos y configuracion usan SIVA.
+- Los ejecutables y scripts operativos fueron renombrados con el prefijo SIVA.
+- Se agrego el banner solicitado al inicio de Python y PowerShell.
+- Los archivos BAT incluyen el mismo banner con comentarios REM compatibles.
+- Se conservaron el propietario y los datos de contacto existentes.
+
+Validacion:
+- Revision de referencias anteriores en archivos y nombres actuales.
+- Compilacion Python, validacion PowerShell y JavaScript.
+- Pruebas automatizadas y recompilacion de ejecutables.
+
+VERSION 1.7.2 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v50.zip
+
+Tipo de cambio:
+Actualizacion de identidad y nomenclatura del producto.
+
+Cambios implementados:
+- El nombre visible anterior se sustituyo por SIVA.
+- El nombre interno anterior se sustituyo por SIVA.
+- Se actualizaron dashboard, agente, instalador, notificador, configuracion,
+  scripts, reglas, pruebas, manuales y metadatos de los ejecutables.
+- Se conservaron los nombres fisicos de ejecutables y scripts para mantener
+  compatibilidad con instalaciones y automatizaciones existentes.
+- Se conservaron propietario, datos de contacto, reglas y funciones actuales.
+
+Validacion:
+- Se comprobo que no quedaran referencias textuales a los nombres anteriores.
+- Se ejecutaron pruebas de Python y validacion JavaScript.
+- Se recompilaron los ejecutables y los paquetes de despliegue.
+
+VERSION 1.7.1 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v49.zip
+
+Tipo de cambio:
+Mejora funcional, interfaz y administracion central de politicas.
+
+Cambios implementados:
+- Se adopto una interfaz oscura tipo consola de inteligencia de amenazas.
+- Se conservaron Resumen, Alertas, Eventos, Equipos, Reglas, funciones,
+  informacion de producto, filtros, graficas, exportacion y sonido.
+- Se agrego el campo target_endpoint a las reglas centrales.
+- Las reglas pueden distribuirse globalmente o a un hostname especifico.
+- El servidor genera una version de politica diferente para cada endpoint.
+- El estado de sincronizacion compara la politica que corresponde a cada equipo.
+- El editor muestra los endpoints registrados y su direccion IP.
+- La tabla de reglas identifica el alcance global o dirigido.
+
+Validacion:
+- Compilacion de Python correcta.
+- JavaScript del dashboard validado.
+- 43 pruebas automatizadas aprobadas.
+- Ejecutables y paquetes de despliegue recompilados.
+
+VERSION 1.7.0 - 2026-10-08
+Respaldo previo: bakups\20260913_EDR_implementacion_v47.zip
+
+Tipo de cambio:
+Proteccion antimalware y uso de telemetria XDR de referencia.
+
+Cambios implementados:
+- Monitor de archivos para Downloads, Desktop, Temp y Startup.
+- Detecciones MAL-001 a MAL-008.
+- Lista local de hashes SHA-256 validados.
+- Integracion opcional con Microsoft Defender.
+- Cuarentena automatica para coincidencias SHA-256 y configurable para otras detecciones criticas, con manifiesto de restauracion.
+- Visualizacion de actividad de archivos en el dashboard.
+
+Validacion:
+- 42 pruebas automatizadas aprobadas.
+- Defender permanece desactivado por defecto; la cuarentena de coincidencias SHA-256 esta activa.
+
+PROCEDIMIENTO DE CONTROL
+1. Crear un respaldo incremental antes de cada modificacion.
+2. Registrar version, fecha, objetivo y archivos afectados.
+3. Ejecutar pruebas de Python y validacion JavaScript.
+4. Recompilar los ejecutables.
+5. Generar 20260913_EDR_implementacion.zip y siva.zip.
+6. Registrar hashes SHA-256 de los paquetes finales.
+2026-10-15 - Inventario de sistema operativo de endpoints
+- El agente reporta sistema operativo, edicion, version, compilacion, arquitectura, dominio y usuario activo.
+- El servidor conserva el ultimo inventario valido sin afectar agentes de versiones anteriores.
+- La pestana Equipos muestra el inventario y permite consultar su historial de cambios.
+- Se agrego una API autenticada para consultar el historial del sistema operativo por endpoint.
+
+2026-10-15 - Tema azul del dashboard
+- Se sustituyo la identidad roja del dashboard por una paleta azul profesional.
+- Se conservaron el diseno, la distribucion, las funciones y los colores semanticos de severidad.
+- Se adapto el login, la navegacion, las tarjetas, las tablas, los dialogos y las vistas responsivas.
+
+2026-10-15 - Vistas compactas de equipos y alertas
+- Se retiro la columna Arquitectura de la pestana Equipos.
+- El historial del sistema operativo ahora se presenta en un modal formateado.
+- Detalle de la deteccion y Comando usan una vista resumida con boton Ver detalle.
+
+2026-10-15 - Favicon azul
+- Se creo un favicon azul independiente para el dashboard web.
+- El icono rojo original se conserva para las alertas y los componentes operativos.
+
+2026-10-16 - Tendencia de riesgo por hora
+- La grafica de las ultimas 24 horas ahora contiene 24 intervalos consecutivos de una hora.
+- Las horas sin alertas se representan con valor cero y ya no desaparecen de la serie.
+- El eje temporal muestra horas locales de Ciudad de Mexico.
+
+2026-10-16 - Tendencia horaria por severidad
+- La tendencia de 24 horas ahora muestra cuatro series: critica, alta, media y baja.
+- Cada linea utiliza el mismo color de su tarjeta de riesgo e incluye una leyenda.
+- Las cuatro severidades conservan 24 puntos horarios, incluidos valores en cero.
+
+2026-10-16 - Escala global del dashboard al 90 por ciento
+- Se redujo proporcionalmente toda la interfaz mediante una escala global del 90 por ciento.
+- La escala incluye navegacion, textos, tarjetas, tablas, graficas, formularios y ventanas modales.
+- Se conserva la estructura responsiva y la proporcion original de todos los componentes.
+
+2026-10-18 - Recoleccion y analisis centralizado de logs de seguridad
+- Se agrego un recolector modular de Windows Event Log con checkpoints y estado de capacidades.
+- Se incorporaron autenticacion, privilegios, PowerShell, DNS, fin de proceso, archivos, Registro y conexiones Sysmon.
+- Los eventos se normalizan con fuente, proveedor, categoria, severidad, PID padre, ejecutable, hash e identificador del registro.
+- Se agregaron correlaciones iniciales para fuerza bruta, PsExec/PSEXESVC y persistencia en Registro.
+- El dashboard incluye Logs y Eventos de Seguridad, resumen operativo, filtros historicos y exportacion CSV/JSON.
+- La migracion SQLite conserva los datos existentes y agrega indices para consultas por categoria, fuente y severidad.
+- Se agregaron seis pruebas automatizadas; el conjunto completo contiene 68 validaciones aprobadas.
+
+2026-10-19 - Windows Event Logs mediante API nativa
+- El agente reemplaza el sondeo continuo de wevtutil por suscripciones pull con EvtSubscribe.
+- Se agregaron EvtQuery y EvtRender para consultas historicas e importacion controlada de EVTX.
+- Se enumeran los canales disponibles y se monitorean los seleccionados en event_log_channels.
+- Los bookmarks persisten por canal y se reportan reinicios invalidos, errores, permisos y posibles brechas.
+- Se conservan Event ID, EventRecordID, Provider, Channel, Computer, TimeCreated, Level, SID, EventData y XML.
+- Se agregaron filtros por Event ID y canal, resumen, detalle tecnico y exportacion CSV/JSON.
+- Los destinos remotos requieren HTTPS cuando transport_require_https esta habilitado; loopback admite HTTP.
+- Se agrego Validate-SIVA-EventLogs.ps1 para validaciones controladas sin cambiar auditorias automaticamente.
+- El conjunto completo contiene 71 validaciones automatizadas aprobadas.
+
+2026-10-19 - Detalle de captura y escala uniforme
+- La columna Captura de procesos permite abrir el contenido completo mediante Ver detalle.
+- El resumen permanece compacto para impedir que la tabla de equipos se expanda horizontalmente.
+- La escala global del dashboard se fija en 90 por ciento y agrega una alternativa compatible para navegadores sin zoom CSS.
+
+2026-10-19 - Respaldo local de telemetria remota
+- Se creo Bakup-Logs para conservar una copia JSONL de cada evento remoto aceptado.
+- Los archivos se agrupan por fecha de recepcion, IP de origen y tipo de log.
+- El formato de nombre es AAAAMMDD_IP_TIPO.jsonl y los lotes posteriores se agregan sin sobrescritura.
+
+2026-10-19 - Distribucion selectiva y aislamiento de endpoints
+- Distribucion de reglas permite seleccionar multiples equipos y solicitar actualizacion inmediata.
+- Se agregaron acciones remotas de aislamiento y recuperacion con estado pendiente, aplicado o fallido.
+- El aislamiento conserva la IPv4 del servidor SIVA y bloquea el resto mediante reglas identificadas de Windows Defender Firewall.
+- La recuperacion elimina exclusivamente las reglas creadas por SIVA y los agentes confirman el resultado por heartbeat.
+
+2026-10-19 - Estado inicial limpio para despliegue
+- Se retiraron eventos, alertas, historiales, colas, estados, identidades y credenciales generadas durante las pruebas.
+- El token de ingesta de config.json queda vacio y se genera nuevamente durante el primer inicio del dashboard.
+- data y Bakup-Logs quedan preparados para iniciar una instalacion sin registros previos.
+
+2026-11-23 - Instaladores interactivos para Windows
+- Se crearon instaladores graficos independientes para el agente y el Portal con identidad SIVA en negro y rojo.
+- El instalador del agente exige IPv4, puerto y token validos y comprueba la conexion con el Portal antes de habilitar la instalacion.
+- La regla de firewall del agente se llama SIVA EDR y limita la salida TCP al Portal configurado; no abre puertos entrantes.
+- El instalador del Portal crea la regla SIVA EDR Portal para el puerto seleccionado, limitada a la subred local y al perfil privado.
+- Ambos ejecutables solicitan elevacion administrativa y protegen el directorio de datos y el archivo de configuracion con permisos restringidos.
+
+2026-11-23 - Identidad azul de los instaladores
+- Se retiro la imagen central de bienvenida para simplificar la interfaz.
+- El logotipo azul de SIVA se establecio en el panel lateral y como icono de ventana y ejecutable.
+- Botones, subtitulos, indicadores y barras de progreso adoptaron la paleta azul del dashboard EDR.
+
+2026-11-23 - Instaladores compactos
+- Las ventanas del agente y el Portal se redujeron de 940x620 a 700x450 pixeles, aproximadamente la mitad del area anterior.
+- Se ajustaron logotipo, panel lateral, tipografias, margenes y controles para conservar la legibilidad.
+- Ambos asistentes se abren centrados automaticamente en la pantalla.
+
